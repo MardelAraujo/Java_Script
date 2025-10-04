@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let idadeDigitada = Number(prompt("Digite sua idade:"));
+        if(idadeDigitada < 18){
+            document.write("Você não está apto a tirar a carteira");
+            document.write("<br>");
+        }else if (idadeDigitada >= 18 && idadeDigitada < 21){
+            document.write("Você está apto a tirar a carteira");
+             document.write("<br>");
+        }else if (idadeDigitada >= 21){
+            document.write("Você está apto mas precisa fazer o teste de visão");
+        }else {
+            document.write("Idade Inválida!");
+            document.write("<br>");
+        }
+        document.write("<br>");
+
+        document.write("Fim do programa!");
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

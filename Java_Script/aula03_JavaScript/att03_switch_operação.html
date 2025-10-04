@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Simples</title>
+    <script>
+        let numero1 = parseFloat(prompt("Digite o primeiro número:"));
+        let numero2 = parseFloat(prompt("Digite o segundo número:"));
+        let operacaoMatematica = prompt("Digite a operação que deseja fazer (soma, subtração, divisão, multiplicação):").toLowerCase();
+
+        let resultado;
+
+        switch (operacaoMatematica) {
+            case "soma":
+                resultado = numero1 + numero2;
+                break;
+            case "subtração":
+            case "subtracao": 
+                resultado = numero1 - numero2;
+                break;
+            case "divisão":
+            case "divisao":
+                resultado = numero1 / numero2;
+                break;
+            case "multiplicação":
+            case "multiplicacao":
+                resultado = numero1 * numero2;
+                break;
+            default:
+                resultado = "Operação inválida.";
+        }
+
+        document.write("Resultado: " + resultado);
+    </script>
+</head>
+<body>
+</body>
+</html>

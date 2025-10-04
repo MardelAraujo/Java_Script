@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let diaSemana = Number(prompt("Digite o numero que indica o dia da semana:"));
+        let diaSemanaNome = "";
+
+        switch(diaSemana){
+            case 1:
+                diaSemanaNome = "Domingo";
+                break;
+            case 2:
+                diaSemanaNome = "Segunda";
+                break;
+            case 3:
+                diaSemanaNome = "Terça";
+                break;
+            case 4:
+                diaSemanaNome = "Quarta";
+                break;
+            case 5:
+                diaSemanaNome = "Quinta";
+                break;
+            case 6:
+                diaSemanaNome = "Sexta";
+                break;
+            case 7:
+                diaSemanaNome = "Sábado";
+                break;
+            default:
+                diaSemanaNome = "Dia inválido!";
+                break;
+        }
+        document.write(diaSemanaNome)
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
